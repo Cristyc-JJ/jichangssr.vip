@@ -45,7 +45,7 @@ export const affiliateRegistry: Record<string, AffiliateEntry> = {
     brandName: '光年梯',
     commercialPriority: 3,
     isFeaturedPrimary: false,
-    promoUrl: 'https://gnt001.gntvipaff.cc/#/?code==5bgItxnH',
+    promoUrl: 'https://gnt001.gntvipaff.cc/#/?code=5bgItxnH',
     status: 'CONFIRMED',
     disclosureLabel: '重点次推 #03 · 官方合作',
   },
