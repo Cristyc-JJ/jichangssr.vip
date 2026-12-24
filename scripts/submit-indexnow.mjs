@@ -2,7 +2,7 @@ import { readFileSync, existsSync } from 'node:fs';
 import { resolve } from 'node:path';
 
 const HOST = 'jichangssr.vip';
-const KEY = '21b5eb45c121467b91c0b70b5fed0b9c';
+const KEY = '67374e0109f858b721c4a8de2964ba32';
 const KEY_LOCATION = `https://${HOST}/${KEY}.txt`;
 const ENDPOINT = 'https://api.indexnow.org/indexnow';
 
