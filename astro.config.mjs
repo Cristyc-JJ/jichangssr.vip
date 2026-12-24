@@ -5,7 +5,7 @@ export default defineConfig({
   site: 'https://jichangssr.vip',
   integrations: [
     sitemap({
-      filter: (page) => !page.includes('/404') && !page.endsWith('.xml'),
+      filter: (page) => !page.includes('/404') && !page.includes('/go/') && !page.endsWith('.xml'),
     }),
   ],
   build: {

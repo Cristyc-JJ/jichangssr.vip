@@ -14,6 +14,7 @@ export interface AffiliateEntry {
   commercialPriority: number;
   isFeaturedPrimary: boolean;
   promoUrl: string;
+  promoUrls?: string[];
   status: 'CONFIRMED';
   disclosureLabel: string;
 }
@@ -27,7 +28,12 @@ export const affiliateRegistry: Record<string, AffiliateEntry> = {
     brandName: '边缘节点',
     commercialPriority: 1,
     isFeaturedPrimary: true,
-    promoUrl: 'https://cristyc.edgenovaaff.cc/#/register?code=WWiIvxL9',
+    promoUrl: '/go/bianyuan-jiedian/',
+    promoUrls: [
+      'https://vip02.edgenovaaff.cc/#/register?code=WWiIvxL9',
+      'https://vip03.edgenovaaff.cc/#/register?code=WWiIvxL9',
+      'https://vip01.edgenovaaff.cc/#/register?code=WWiIvxL9',
+    ],
     status: 'CONFIRMED',
     disclosureLabel: '全站主推 #01 · 官方合作',
   },

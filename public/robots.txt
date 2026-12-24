@@ -2,6 +2,7 @@ User-agent: *
 Allow: /
 Disallow: /404
 Disallow: /404.html
+Disallow: /go/
 
 Sitemap: https://jichangssr.vip/sitemap.xml
 Sitemap: https://jichangssr.vip/sitemap-index.xml
